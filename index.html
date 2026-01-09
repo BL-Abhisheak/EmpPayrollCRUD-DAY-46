@@ -2,12 +2,51 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js"></script>
+    <title>Employee Payroll Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    CRUD - EMPLOYEE PAYROLLL APP
+
+<header class="form-header">Employee Payroll Form</header>
+
+<div class="form-container">
+<form id="payrolldataform">
+
+<label>Name</label>
+<input type="text" id="ipname" required>
+
+<label>Profile</label>
+<div class="profile-pics">
+    <label class="pfl"><input type="radio" name="profile" value="1491423.jpg"><img src="images/1491423.jpg"></label>
+    <label class="pfl"><input type="radio" name="profile" value="152516.jpg"><img src="images/152516.jpg"></label>
+    <label class="pfl"><input type="radio" name="profile" value="820630.jpg"><img src="images/820630.jpg"></label>
+</div>
+
+<label>Gender</label>
+<label><input type="radio" name="gender" value="Male"> Male</label>
+<label><input type="radio" name="gender" value="Female"> Female</label>
+
+<label>Department</label>
+<label><input type="checkbox" value="HR"> HR</label>
+<label><input type="checkbox" value="Sales"> Sales</label>
+<label><input type="checkbox" value="Finance"> Finance</label>
+
+<label>Salary</label>
+<input type="range" id="salary" min="10000" max="100000" value="40000">
+
+<label>Start Date</label>
+<select id="day"><option>1</option><option>2</option><option>3</option></select>
+<select id="month"><option>Jan</option><option>Feb</option><option>Mar</option></select>
+<select id="year"><option>2026</option><option>2025</option></select>
+
+<div id="buttons">
+    <button type="submit">Save</button>
+    <button type="button" onclick="window.location='empl-display.html'">Cancel</button>
+</div>
+
+</form>
+</div>
+
 </body>
 </html>
